@@ -1,9 +1,23 @@
-# Signal-Processing-and-System-Identification
+# EGR3031 - Signal Processing and Systems Identification
 
-## EGR3031 - Task 1: RC Band-Pass Filter
+## Project Overview
 
-This project implements an RC band-pass filter
-using Python with a target passband of 16–159 Hz.
+This project investigates digital band-pass filtering
+with a target frequency range of 16–159 Hz.
+
+Task 1 implements and evaluates an RC band-pass filter.
+
+Task 2 compares Butterworth prototype orders of
+2, 4, 6 and 8 to evaluate filtering performance
+and computational efficiency.
+
+## Project Files
+
+- rc_bandpass.py - Task 1 implementation.
+- higher_order_bandpass.py - Task 2 implementation.
+- EGR3031_RC_Bandpass_Filter.ipynb - Google Colab notebook.
+- requirements.txt - Required Python libraries.
+- README.md - Project documentation.
 
 ## Required Libraries
 
@@ -14,27 +28,38 @@ using Python with a target passband of 16–159 Hz.
 
 ## Installation
 
+Install the required libraries using:
+
 pip install -r requirements.txt
 
-## How to Run
+## Input Dataset
 
-1. Place the supplied WAV file in the project folder.
-2. Rename the WAV file to input.wav.
-3. Run the following command:
+Place the supplied test_signals.wav file in the
+project directory and rename it to input.wav.
+
+The supplied dataset is excluded from this submission
+in accordance with the assessment instructions.
+
+## Running the Project
+
+Run Task 1:
 
 python rc_bandpass.py
 
-## Expected Results
+Run Task 2:
 
-- Original and filtered audio signals
-- Time-domain graphs
-- Frequency-domain FFT graphs
-- Attenuation calculations
-- Theoretical and measured frequency response
-- CSV results for technical analysis
+python higher_order_bandpass.py
 
-## Limitations
+Alternatively, open the Jupyter notebook in Google
+Colab, provide the input WAV file and run the cells
+in sequential order.
 
-The initial program assumes 11 consecutive
-frequency segments of equal duration.
-This must be verified using the supplied WAV file.
+## Final Filter Selection
+
+The fourth-order Butterworth prototype was selected
+as a compromise between passband preservation,
+stopband attenuation and computational efficiency.
+
+## Development Environment
+
+Python, Google Colab and GitHub.
